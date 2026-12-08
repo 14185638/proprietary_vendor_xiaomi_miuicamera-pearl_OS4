@@ -6,12 +6,20 @@ which contains the 6.1 camera integration. It is the staging area for the
 
 ## APK baseline
 
-- Version name: `6.6.000460.0`
-- Version code: `660004600`
+- Version name: `6.6.000460.1` (current staged APK, replaced 2026-11-14)
+- Version code: `660004601`
 - Package: `com.android.camera`
-- Baseline APK SHA-256: `7543f1f213a1e4b106cd5aa5e4278a1719d5c5db778d2ea5c15580bc90ccc5b8`
-- Staged patched APK SHA-256: `6340a5445cc8d170d8e35606eb34756e482b743248c33422e4095a38611df43c`
-- Baseline APK used for verification: `/tmp/pearl-camera-test/original-6.6.apk`
+- Platform: Android 17 (compileSdk 37), extracted from PixelOS_pearl-17.0-20261104
+- Current staged APK SHA-256: `ce09cca7a112c2e6083f1e17e7a38593c76d0645341f3c806d30ded763efd524`
+- Previous patched APK (6.6.000460.0, Android 16) kept at
+  `vendor/proprietary/system/priv-app/MiuiCamera/backup/MiuiCamera-6.6.000460.0-patched.apk`
+  (SHA-256: `6340a5445cc8d170d8e35606eb34756e482b743248c33422e4095a38611df43c`)
+- Old baseline APK SHA-256: `7543f1f213a1e4b106cd5aa5e4278a1719d5c5db778d2ea5c15580bc90ccc5b8`
+
+> NOTE: The patches under `miui-camera-patches/` were written against the
+> 6.6.000460.0 (Android 16) smali. They do NOT apply to the newly staged
+> 6.6.000460.1 APK and need to be re-ported before running `extract-files.sh`,
+> otherwise the apktool patch step will fail.
 
 The APK is a single monolithic package with ten dex files. Patched smali is
 represented by apktool paths such as `smali/S8/e.smali`, `smali/S8/d.smali`,

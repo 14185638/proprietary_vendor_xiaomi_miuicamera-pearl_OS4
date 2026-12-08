@@ -1,5 +1,7 @@
 # The six libraries below are shared with the 6.1 MIUI Camera integration.
-# The APK is the patched 6.6.000460.0 build currently staged in this tree.
+# The APK is the 6.6.000460.1 build from PixelOS_pearl-17.0-20261104, staged
+# unpatched; the miui-camera-patches/ set still targets 6.6.000460.0 and must
+# be re-ported before extract-files.sh can rebuild it.
 # Source-side paths will be finalized together with extract-files.sh.
 
 product/priv-app/MiuiCamera/MiuiCamera.apk:system/priv-app/MiuiCamera/MiuiCamera.apk;OVERRIDES=GoogleCamera,Camera2,Aperture,Flash
